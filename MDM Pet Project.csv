@@ -1,0 +1,31 @@
+index,book_name,book_type,book_genre,pages_read,chapters_read,read_start_time,read_end_time,time_read,timeframe,date,weekday,place
+1,Kagurabachi,Manga,Shonen,30,2,18:15,18:26,0:11,evening,23/10/2026,Friday,University
+2,DanDaDan,Manga,Shonen,61,3,17:10,17:17,0:07,evening,26/10/2026,Monday,University
+3,Kagurabachi,Manga,Shonen,15,1,17:21,17:25,0:04,evening,26/10/2026,Monday,University
+4,Sakamoto Days,Manga,Shonen,57,3,17:28,17:34,0:06,evening,26/10/2026,Monday,University
+5,SpyxFamily,Manga,Shonen,42,2,17:39,17:53,0:14,evening,26/10/2026,Monday,University
+6,Kagurabachi,Manga,Shonen,30,2,23:57,0:05,0:08,night,11/11/2026,Wednesday,Student residence
+7,DanDaDan,Manga,Shonen,51,2,0:09,0:16,0:07,night,12/11/2026,Thursday,Student residence
+8,Sakamoto Days,Manga,Shonen,38,2,0:19,0:25,0:06,night,12/11/2026,Thursday,Student residence
+9,SpyxFamily,Manga,Shonen,19,1,17:37,17:44,0:07,evening,12/11/2026,Thursday,University
+10,Amor Líquido,Essay,Sociology,6,0,16:10,16:27,0:17,evening,13/11/2026,Friday,Public Transport
+11,Sakamoto Days,Manga,Shonen,19,1,13:03,13:09,0:06,noon,17/11/2026,Tuesday,Public Transport
+12,DanDaDan,Manga,Shonen,23,1,17:51,17:54,0:03,evening,17/11/2026,Tuesday,University
+13,Sakamoto Days,Manga,Shonen,23,1,10:15,10:20,0:05,morning,24/11/2026,Tuesday,Public Transport
+14,SpyxFamily,Manga,Shonen,18,1,10:22,10:32,0:10,morning,24/11/2026,Tuesday,Public Transport
+15,DanDaDan,Manga,Shonen,19,1,16:26,16:29,0:03,evening,26/11/2026,Thursday,Public Transport
+16,Kagurabachi,Manga,Shonen,45,3,23:34,23:41,0:07,night,01/12/2026,Tuesday,Home
+17,Jojo's,Manga,Shonen ,41,1,0:03,0:34,0:31,night,07/12/2026,Monday,Home
+18,Amor Líquido,Essay,Sociology,4,0,23:51,0:08,0:17,night,08/12/2026,Tuesday,Home
+19,Kagurabachi,Manga,Shonen,17,1,18:42,18:44,0:02,evening,12/12/2026,Saturday,Student residence
+20,DanDaDan,Manga,Shonen,19,1,18:44,18:49,0:05,evening,12/12/2026,Saturday,Student residence
+21,SpyxFamily,Manga,Shonen,19,1,0:43,0:51,0:08,night,13/12/2026,Sunday,Home
+22,Amor Líquido,Essay,Sociology,8,0,13:47,14:05,0:18,noon,13/12/2026,Sunday,Home
+23,Amor Líquido,Essay,Sociology,3,0,20:04,20:08,0:04,evening,13/12/2026,Sunday,Student residence
+24,,,,,,,,0:00,,,,
+25,,,,,,,,0:00,,,,
+26,,,,,,,,0:00,,,,
+27,,,,,,,,0:00,,,,
+28,,,,,,,,0:00,,,,
+29,,,,,,,,0:00,,,,
+30,,,,,,,,,,,,
